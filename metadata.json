@@ -1,0 +1,6 @@
+{
+  "name": "Trade Journal",
+  "description": "Simple Trading Journal app letting users record profits and losses across multiple accounts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
